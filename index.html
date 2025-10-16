@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakshi's Expense Tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Section 1: Hero / Welcome -->
+  <section class="section home">
+    <div class="content">
+      <h1>Smart Expense Tracker</h1>
+      <p>Manage, monitor, and split your expenses effortlessly — designed for simplicity and precision.</p>
+      <a href="#tracker" class="cta-button">Start Tracking</a>
+      <div class="scroll-down">↓ Scroll to explore</div>
+    </div>
+  </section>
+
+  <!-- Section 2: Expense Tracker -->
+  <section class="section tracker" id="tracker">
+    <div class="app-container">
+      <h1>Track Your Expenses</h1>
+      <p class="desc">Keep a real-time view of your spending habits and manage your finances smartly.</p>
+      <div class="input-area">
+        <input type="text" id="expense-name" placeholder="Expense name" />
+        <input type="number" id="expense-amount" placeholder="Amount" />
+        <button onclick="addExpense()">Add Expense</button>
+      </div>
+      <ul id="expense-list"></ul>
+      <div class="summary">Total: ₹<span id="total">0</span></div>
+    </div>
+  </section>
+
+  <!-- Section 3: Expense Splitter -->
+  <section class="section splitter">
+    <div class="app-container">
+      <h1>Split Your Bills</h1>
+      <p class="desc">Easily divide shared costs between friends, roommates, or teammates.</p>
+      <div class="splitter-area">
+        <input type="number" id="num-people" placeholder="Number of people" />
+        <button onclick="splitExpense()">Split Expense</button>
+        <p id="split-result"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Footer -->
+  <section class="section footer">
+    <div class="content">
+      <h2>Built with 💙 by <span class="highlight">Sakshi S</span></h2>
+      <p>Created for learning and innovation. Code. Experiment. Grow. 🚀</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
